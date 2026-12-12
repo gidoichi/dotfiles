@@ -54,9 +54,9 @@
 
 
 ;; renovate: datasource=git-refs packageName=https://github.com/xenodium/acp.el currentValue=main
-(package! acp :pin "041470ecff003630e03f061584d41071c36f0124") ;; for agent-shell
+(package! acp :pin "d88257acea098a4777366a42c177a27f0b2ca103") ;; for agent-shell
 ;; renovate: datasource=git-refs packageName=https://github.com/xenodium/agent-shell currentValue=main
-(package! agent-shell :pin "df08207bc51dd4391951528b53c5e83577da955d")
+(package! agent-shell :pin "59d2cd72e0c176eb8cfed147e61fd23a9faaf678")
 ;; renovate: datasource=git-refs packageName=https://github.com/ema2159/centaur-tabs currentValue=master
 (package! centaur-tabs :pin "24490495bce04bec2b8b3718f71f82e73a856602"
   ;; workaround https://github.com/doomemacs/doomemacs/issues/7904
@@ -65,10 +65,10 @@
 (package! centaur-tabs :pin "24490495bce04bec2b8b3718f71f82e73a856602"
   :disable (not (doom-module-active-p :ui 'tabs)))
 ;; renovate: datasource=git-refs packageName=https://github.com/copilot-emacs/copilot.el currentValue=main
-(package! copilot :pin "277ca357422ba34bcf7fe650cb720580994eea84"
+(package! copilot :pin "88fa69cf3707d7f30dd7dadf39f77ddc09f4c33a"
   :recipe (:host github :repo "copilot-emacs/copilot.el"))
 ;; renovate: datasource=git-refs packageName=https://github.com/hamano/locale-eaw currentValue=master
-(package! eaw :pin "c6f5f0413ca3b583f52247247b4c436ce063091c"
+(package! eaw :pin "2143df0c297333e77791e4d20b2746a53d925790"
   :recipe (:host github :repo "hamano/locale-eaw" :files ("dist/*.el")))
 ;; renovate: datasource=git-refs packageName=https://github.com/Fanael/edit-indirect currentValue=master
 (package! edit-indirect :pin "82a28d8a85277cfe453af464603ea330eae41c05")
@@ -80,9 +80,9 @@
 ;; renovate: datasource=git-refs packageName=https://github.com/dochang/json5-ts-mode currentValue=master
 (package! json5-ts-mode :pin "8ef36adff943bed504148e54cfff505b92674c10")
 ;; renovate: datasource=git-refs packageName=https://github.com/masutaka/emacs-helm-ghq currentValue=master
-(package! helm-ghq :pin "4d25fa9af579500ecc793a7292bf242221ed38a7")
+(package! helm-ghq :pin "1893373e6ddee253a1a541a89e0ed44e309cdc0d")
 ;; renovate: datasource=git-refs packageName=https://github.com/emacs-helm/helm-ls-git currentValue=master
-(package! helm-ls-git :pin "dd0ed5847d4bf1b27e767cf194475ada88ee8898")
+(package! helm-ls-git :pin "89c67f7a91648ad4fc7adc6539234270c99bf466")
 ;; renovate: datasource=git-refs packageName=https://github.com/emacs-jp/init-loader currentValue=master
 (package! init-loader :pin "1837769c872b6453c7c02490f50a6eb322156c2c")
 ;; renovate: datasource=git-refs packageName=https://github.com/andreasjansson/language-detection.el currentValue=master
@@ -100,7 +100,7 @@
 (package! ssh-agency :pin "2a6e1784b42b6179da11c6c1077faaa0eb484e0d"
   :ignore (not (eq system-type 'gnu/linux)))
 ;; renovate: datasource=git-refs packageName=https://github.com/renzmann/treesit-auto currentValue=main
-(package! treesit-auto :pin "31466e4ccfd4f896ce3145c95c4c1f8b59d4bfdf")
+(package! treesit-auto :pin "3106c739c2a84bec2cb671997fe074e5dd5dd967")
 (package! tty-format :pin "557d5137766f011f72a9324902ee23e650fa4c80") ;; from user42
 (package! undo-tree :pin "d8f72bbe7d3c3a2808986febd3bb1a46d4da7f51")
 ;; renovate: datasource=git-refs packageName=https://github.com/casouri/valign currentValue=main
